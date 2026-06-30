@@ -1,0 +1,18 @@
+import { FontAwesomeIcon } from "@fortawesome/react-fontawesome";
+
+export default function SectionCard({ title, icon, children, action }) {
+    return (
+        <div className="bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 rounded-xl shadow-sm dark:shadow-none">
+            <div className="flex items-center justify-between px-5 py-3.5 border-b border-slate-100 dark:border-slate-800">
+                <div className="flex items-center gap-2">
+                    <div className="w-7 h-7 rounded-lg bg-indigo-50 dark:bg-indigo-900/30 flex items-center justify-center">
+                        <FontAwesomeIcon icon={icon} className="text-xs text-indigo-500 dark:text-indigo-400" />
+                    </div>
+                    <h3 className="text-sm font-bold text-slate-800 dark:text-white">{title}</h3>
+                </div>
+                {action}
+            </div>
+            <div className="p-5">{children}</div>
+        </div>
+    );
+}
